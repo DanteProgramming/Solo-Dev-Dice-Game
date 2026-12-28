@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1160" viewBox="0 0 1600 1160">
-<title>The Blackwater Belle • Playable lounge floor plan</title>
-<desc>LOADED concept A01. A twelve by seven metre riverboat lounge with chamfered bow corners. Stand to the right of the player chair and walk northeast to the merchant. The aft doors remain shut.</desc>
+<title>The Blackwater Belle • Main gambling floor</title>
+<desc>LOADED concept A02. A windowless twelve by seven metre riverboat lounge with chamfered bow corners. Stand to the right of the player chair and walk northeast to the merchant. The aft doors remain shut. Take the brass-railed stairs at the bow to reach the boss area on the second floor.</desc>
 <defs>
 <style>
 text{font-family:Arial,sans-serif;fill:#fff0d0;text-anchor:middle}
@@ -26,11 +26,6 @@ text{font-family:Arial,sans-serif;fill:#fff0d0;text-anchor:middle}
 <radialGradient id="felt"><stop stop-color="#307e5f"/><stop offset="1" stop-color="#114633"/></radialGradient>
 <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#d2904f"/><stop offset=".5" stop-color="#98542d"/><stop offset="1" stop-color="#662e1c"/></linearGradient>
 <path id="inside" d="M200 240H1300L1400 340V840L1300 940H200Z"/>
-<g id="port">
-<rect x="-38" y="-24" width="76" height="27" rx="8" fill="#19363d" stroke="#edc67b" stroke-width="4"/>
-<rect x="-30" y="-17" width="60" height="13" rx="4" fill="#70c8d3"/>
-<path d="M-19 -5l10 -11m0 11l10 -11m15 11l10 -11" stroke="#c7f4e6" stroke-width="3"/>
-</g>
 <g id="lamp">
 <circle r="100" fill="url(#light)"/>
 <circle r="16" fill="#503226" stroke="#dfab58" stroke-width="3"/><circle r="10" fill="#ffdd7f"/><circle r="6" fill="#fff7ce"/>
@@ -65,7 +60,7 @@ text{font-family:Arial,sans-serif;fill:#fff0d0;text-anchor:middle}
 <path d="M35 90V35H90M1510 35H1565V90M35 1070V1125H90M1510 1125H1565V1070" fill="none" stroke="#d1ab6a" stroke-width="4"/>
 <text x="800" y="64" class="cap">L O A D E D   /   1 9 2 9</text>
 <text x="800" y="128" class="title">The Blackwater Belle</text>
-<text x="247" y="97" class="cap">LOUNGE PLAN</text><text x="1353" y="97" class="cap">CONCEPT  01</text>
+<text x="247" y="97" class="cap">MAIN GAMBLING FLOOR</text><text x="1353" y="97" class="cap">CONCEPT  02</text>
 <path d="M95 113H400M1200 113H1505" class="fine"/><use xlink:href="#star" x="418" y="113"/><use xlink:href="#star" x="1182" y="113"/>
 <g class="fine"><path d="M200 203V162M1400 310V162M200 178H724M876 178H1400M192 186l16-16M1392 186l16-16M155 240H105M155 940H105M120 240V518M120 662V940M112 248l16-16M112 948l16-16" /></g>
 <text x="800" y="186" class="dim">12.0 m</text><text class="dim" transform="translate(127 590) rotate(-90)">7.0 m</text>
@@ -77,14 +72,16 @@ text{font-family:Arial,sans-serif;fill:#fff0d0;text-anchor:middle}
 <use xlink:href="#inside" fill="url(#shade)"/><use xlink:href="#inside" fill="url(#grid)"/>
 <path d="M213 253H1294L1387 346V834L1294 927H213Z" class="fine" opacity=".52"/>
 <!-- Perimeter fittings -->
-<use xlink:href="#port" x="325" y="240"/><use xlink:href="#port" x="485" y="240"/><use xlink:href="#port" x="690" y="240"/><use xlink:href="#port" x="865" y="240"/>
-<use xlink:href="#port" transform="translate(1400 437) rotate(90)"/><use xlink:href="#port" transform="translate(1400 590) rotate(90)"/><use xlink:href="#port" transform="translate(1400 743) rotate(90)"/>
-<use xlink:href="#port" transform="translate(520 940) rotate(180)"/><use xlink:href="#port" transform="translate(690 940) rotate(180)"/><use xlink:href="#port" transform="translate(935 940) rotate(180)"/><use xlink:href="#port" transform="translate(1150 940) rotate(180)"/>
 <use xlink:href="#bench" x="385" y="249"/><use xlink:href="#cocktail" x="330" y="379"/><use xlink:href="#cocktail" x="440" y="379"/>
-<use xlink:href="#bench" transform="translate(1040 931) rotate(180)"/><use xlink:href="#cocktail" x="986" y="802"/><use xlink:href="#cocktail" x="1094" y="802"/>
-<text class="label" x="385" y="454">BOOTH</text><text class="label" x="1040" y="747">BOOTH</text>
-<use xlink:href="#lamp" x="217" y="461"/><use xlink:href="#lamp" x="217" y="719"/><use xlink:href="#lamp" x="576" y="259"/><use xlink:href="#lamp" x="806" y="259"/><use xlink:href="#lamp" x="812" y="922"/><use xlink:href="#lamp" x="1263" y="922"/>
-<text class="label" x="690" y="311">PORTHOLE</text><path d="M690 279V254" class="fine"/>
+<use xlink:href="#bench" transform="translate(992 931) rotate(180)"/><use xlink:href="#cocktail" x="938" y="802"/><use xlink:href="#cocktail" x="1046" y="802"/>
+<text class="label" x="385" y="454">BOOTH</text><text class="label" x="992" y="906">BOOTH</text>
+<use xlink:href="#lamp" x="217" y="461"/><use xlink:href="#lamp" x="217" y="719"/><use xlink:href="#lamp" x="576" y="259"/><use xlink:href="#lamp" x="806" y="259"/><use xlink:href="#lamp" x="812" y="922"/><use xlink:href="#lamp" x="1275" y="922"/>
+<!-- Solid wall with a brass fan inlay behind the opponent -->
+<rect x="607" y="244" width="166" height="26" rx="3" fill="#411f1a" stroke="#bc8545" stroke-width="3"/>
+<path d="M613 252H767M614 263H766" stroke="#d6a563" stroke-width="2"/>
+<path d="M646 247L653 270 671 286H709L727 270 734 247Z" fill="#451b1e" stroke="#d8a553" stroke-width="3"/>
+<path d="M689 286L656 252M689 286L673 248M690 286V247M691 286L707 248M691 286L724 252" stroke="#ffc56b" stroke-width="3"/>
+<use xlink:href="#star" x="690" y="286"/>
 <!-- Closed double doors and runner -->
 <path d="M201 502H174V678H201Z" fill="#0b2024"/>
 <rect x="183" y="506" width="16" height="168" fill="#522d1d" stroke="#deaa63" stroke-width="3"/><path d="M179 590h25M178 506h29M178 674h29" stroke="#efbd72" stroke-width="5"/>
@@ -125,8 +122,32 @@ text{font-family:Arial,sans-serif;fill:#fff0d0;text-anchor:middle}
 <g fill="#143c38" stroke="#88ffdf" stroke-width="4"><circle cx="830" cy="750" r="16"/><circle cx="1110" cy="515" r="16"/></g>
 <path d="M823 750h14m-7-7v14M1103 519l7-10 7 10" fill="none" stroke="#baffea" stroke-width="3"/>
 <path d="M-10 -10L7 0L-10 10" transform="translate(970 632.5) rotate(-40)" fill="none" stroke="#88ffdf" stroke-width="6"/>
-<text class="label" x="907" y="769">STAND</text><text class="label" x="1190" y="523">SHOP</text>
-<text transform="translate(1340 590) rotate(-90)" class="label">RIVER VIEW</text>
+<text class="label" x="909" y="751">STAND</text><text class="label" x="1190" y="523">SHOP</text>
+<!-- Bow staircase. The ascending return ends on floor two. -->
+<g transform="translate(1100 579)">
+<rect x="0" y="0" width="292" height="230" rx="6" fill="#32160f" stroke="#241615" stroke-width="5"/>
+<rect x="0" y="5" width="286" height="220" fill="#874324"/>
+<path d="M0 20H270V210H0V130H186V100H0Z" fill="#772032" stroke="#4d1521" stroke-width="3"/>
+<path d="M0 28H261V202H0M0 92H195V138H0" stroke="#e5b26a" stroke-width="3" fill="none"/>
+<path d="M3 8v100m0 14v100" stroke="#361216" stroke-width="5"/><path d="M6 8v100m0 14v100" stroke="#e1ac73" stroke-opacity=".61" stroke-width="2"/>
+<path d="M28 8v100m0 14v100" stroke="#361216" stroke-width="5"/><path d="M31 8v100m0 14v100" stroke="#e1ac73" stroke-opacity=".61" stroke-width="2"/>
+<path d="M53 8v100m0 14v100" stroke="#361216" stroke-width="5"/><path d="M56 8v100m0 14v100" stroke="#e1ac73" stroke-opacity=".61" stroke-width="2"/>
+<path d="M78 8v100m0 14v100" stroke="#361216" stroke-width="5"/><path d="M81 8v100m0 14v100" stroke="#e1ac73" stroke-opacity=".61" stroke-width="2"/>
+<path d="M103 8v100m0 14v100" stroke="#361216" stroke-width="5"/><path d="M106 8v100m0 14v100" stroke="#e1ac73" stroke-opacity=".61" stroke-width="2"/>
+<path d="M128 8v100m0 14v100" stroke="#361216" stroke-width="5"/><path d="M131 8v100m0 14v100" stroke="#e1ac73" stroke-opacity=".61" stroke-width="2"/>
+<path d="M153 8v100m0 14v100" stroke="#361216" stroke-width="5"/><path d="M156 8v100m0 14v100" stroke="#e1ac73" stroke-opacity=".61" stroke-width="2"/>
+<path d="M178 8v100m0 14v100" stroke="#361216" stroke-width="5"/><path d="M181 8v100m0 14v100" stroke="#e1ac73" stroke-opacity=".61" stroke-width="2"/>
+<path d="M0 5H286V225H0M0 115H179" stroke="#361910" stroke-width="15" stroke-linejoin="round" fill="none"/>
+<path d="M0 5H286V225H0M0 115H179" stroke="#d69846" stroke-width="6" stroke-linejoin="round" fill="none"/>
+<path d="M0 4H286V224H0M0 114H179" stroke="#ffe6a0" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="2" cy="5" r="9" fill="#d79746" stroke="#422518" stroke-width="3"/><circle cx="0" cy="3" r="3.5" fill="#ffefbf"/><circle cx="2" cy="115" r="9" fill="#d79746" stroke="#422518" stroke-width="3"/><circle cx="0" cy="113" r="3.5" fill="#ffefbf"/><circle cx="2" cy="225" r="9" fill="#d79746" stroke="#422518" stroke-width="3"/><circle cx="0" cy="223" r="3.5" fill="#ffefbf"/><circle cx="179" cy="115" r="9" fill="#d79746" stroke="#422518" stroke-width="3"/><circle cx="177" cy="113" r="3.5" fill="#ffefbf"/><circle cx="283" cy="5" r="9" fill="#d79746" stroke="#422518" stroke-width="3"/><circle cx="281" cy="3" r="3.5" fill="#ffefbf"/><circle cx="283" cy="225" r="9" fill="#d79746" stroke="#422518" stroke-width="3"/><circle cx="281" cy="223" r="3.5" fill="#ffefbf"/>
+<path d="M56 60H224Q237 60 237 73V157Q237 170 224 170H27" stroke="#4f1418" stroke-width="10" fill="none"/>
+<path d="M56 60H224Q237 60 237 73V157Q237 170 224 170H27" stroke="#ffe7a6" stroke-width="4" fill="none"/>
+<path d="M125 48L143 60 125 72M225 111l12 14 12-14M40 157L22 170 40 183" fill="none" stroke="#fff2b9" stroke-linejoin="round" stroke-width="5"/>
+<text class="label" x="30" y="67">UP</text>
+</g>
+<text class="label" x="1228" y="849">STAIRS TO BOSS</text>
+<text class="small" x="1228" y="876">Second floor</text>
 <path d="M90 994H1510" stroke="#a88352" stroke-width="2"/>
 <path d="M552 1018V1101M1072 1018V1101" stroke="#a88352" stroke-width="1.5"/>
 <text x="310" y="1036" class="cap">FLOOR SCALE</text>
