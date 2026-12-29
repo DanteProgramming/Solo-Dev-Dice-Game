@@ -6,14 +6,14 @@ Use this as the single live record for Codex, Antigravity and the project owner.
 
 | Field | Value |
 |---|---|
-| Last verified checkpoint | None |
-| Next checkpoint | C00 · Read-only planning |
-| Authorized work | Documentation only. No game implementation has been requested. |
-| Project root / branch | Unknown |
-| Unity version / renderer / input | Unverified |
-| Builder / reviewer | Unassigned |
-| Current file ownership | None |
-| Next action | When ready, give either agent the first prompt in section 1 of the guide. |
+| Last verified checkpoint | C01 · Plain C# scoring |
+| Next checkpoint | Await owner direction |
+| Authorized work | C01 only, complete |
+| Project root / branch | C:/Users/teakw/OneDrive/Documents/GitHub/Solo-Dev-Dice-Game on main |
+| Unity version / renderer / input | 6000.3.23f1, URP 17.3.0 and Input System 1.20.0 in manifest |
+| Builder / reviewer | Codex / unassigned |
+| Current file ownership | C01 handed off |
+| Next action | Review C01 when authorized |
 
 ## Roadmap
 
@@ -22,7 +22,7 @@ Use **Ready**, **Active**, **Review**, **Unverified**, **Fix**, **Passed** or **
 | ID | Outcome | Status | Evidence or issue |
 |---|---|---|---|
 | C00 | Written plan and project inventory | Ready | Read-only, return proposed entry in chat |
-| C01 | Scoring verified | Later | — |
+| C01 | Scoring verified | Passed | 41 checks passed in Windows PowerShell |
 | C02 | One playable turn | Later | — |
 | C03 | Complete match and rematch | Later | Three-match playtest |
 | C04 | Shared pot and eligibility | Later | — |
@@ -77,4 +77,8 @@ Next single action
 
 ## Session history
 
-No development sessions recorded.
+### 2026-12-28 · C01 · Codex · DICE-Q7M4K2VX
+
+Built on main at 2ad025c9bb5892137913ac54adcfee354bdb04a4. Added Assets/DiceScoring.cs and its .meta, plus C01.ps1. Updated this tracker. Selections use zero-based slots within one roll. The scorer returns the highest total covering every selected slot exactly once.
+
+From the root run `powershell.exe -NoProfile -File .\C01.ps1`. Observed C01 PASS (41 checks), including scoring rows, invalid selections, overlap and all 63 subsets each of 153336 (best 450) and 223346 (bust). No previous playable checkpoint recorded. Unity import unverified. No scene wiring required. For an Editor check, open this project in 6000.3.23f1, wait for compilation and check the Console for zero scorer errors. Independent review pending. Stop at C01.
